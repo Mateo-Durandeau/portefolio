@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  portfolio:
+    build: .          # on build depuis le Dockerfile local
+    ports:
+      - "5173:5173"   # port local:port container
+    volumes:
+      - .:/app        # hot reload : les changements locaux sont répercutés
+      - /app/node_modules  # on garde les node_modules du container
+    environment:
+      - NODE_ENV=development

@@ -1,0 +1,7 @@
+/* Import de Tailwind - les 3 lignes sont obligatoires */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import des icones PrimeVue */
+@import 'primeicons/primeicons.css';
